@@ -11,4 +11,4 @@ I work on derivative-free robust obtimization, in a context of expensive multi-f
 
 # CV
 
-You can access my [CV](/documents/CV/cv_guillaume_pierron.pdf) here.
+You can access my [CV](/documents/CV/locked_cv_guillaume_pierron.pdf) here.
