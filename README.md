@@ -7,7 +7,7 @@
 
 I am a PhD student at [Centrale Lyon](https://www.ec-lyon.fr/) and [IFP Énergies nouvelles](https://www.ifpenergiesnouvelles.fr/).
 
-I work on derivative-free robust obtimization, in a context of expensive multi-fidelity data. 
+I work on derivative-free robust obtimization, in presence of expensive multi-fidelity data. 
 
 # CV
 
